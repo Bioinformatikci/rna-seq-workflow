@@ -46,7 +46,7 @@ The project is designed as a clean proof-of-work repository for an end-to-end RN
 
 ## Dataset
 
-This project uses the Bioconductor `airway` experiment package. The dataset contains RNA-seq read counts from human airway smooth muscle cell lines treated with dexamethasone and matched untreated controls.
+This project uses the Bioconductor `airway` experiment package. The dataset contains RNA-seq read counts from human airway smooth muscle cell lines treated with dexamethasone and matched untreated controls. The data come from Himes et al. (2014), *PLoS ONE* 9(6): e99625 (GEO accession GSE52778).
 
 Primary analysis contrast:
 

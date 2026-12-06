@@ -18,7 +18,7 @@ If `Rscript` is not found, install R:
 winget install RProject.R
 ```
 
-Then close and reopen PowerShell or Codex so the PATH refreshes.
+Then close and reopen PowerShell (or your terminal) so the PATH refreshes.
 
 ## Run Analysis
 

@@ -7,7 +7,7 @@ $rscript = Get-Command Rscript -ErrorAction SilentlyContinue
 if (-not $rscript) {
   Write-Host "Rscript was not found in PATH."
   Write-Host ""
-  Write-Host "Install R, then reopen PowerShell/Codex and run:"
+  Write-Host "Install R, then reopen PowerShell and run:"
   Write-Host "  Rscript run_analysis.R"
   Write-Host ""
   Write-Host "Windows option:"
