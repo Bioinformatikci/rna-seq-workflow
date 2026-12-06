@@ -1,6 +1,6 @@
 # RNA-seq Workflow
 
-A reproducible RNA-seq analysis workflow demonstrating differential expression analysis, publication-ready visualizations, and structured result reporting.
+A reproducible RNAseq analysis workflow demonstrating differential expression analysis, publication-ready visualizations, and structured result reporting.
 
 | PCA | Volcano plot |
 | --- | --- |
